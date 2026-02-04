@@ -1,0 +1,25 @@
+{
+  "name": "bidwise-project",
+  "version": "1.0.0",
+  "description": "Bid-Wise - Real-time auction platform",
+  "scripts": {
+    "setup": "powershell -ExecutionPolicy Bypass -File ./setup.ps1",
+    "install-all": "cd backend && npm install && cd ../frontend && npm install --legacy-peer-deps",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start"
+  },
+  "keywords": [
+    "auction",
+    "bidding",
+    "real-time",
+    "socket.io",
+    "next.js",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT"
+}
